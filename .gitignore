@@ -1,0 +1,9 @@
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep private notes and exports out of the public repository.
+private/
+*.local.md
